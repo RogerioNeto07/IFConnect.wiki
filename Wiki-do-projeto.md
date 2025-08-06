@@ -38,6 +38,10 @@ Critério de aceitação: Sistema de notificação funcional com marcação como
 História: Quero salvar contatos favoritos para acesso rápido.  
 Critério de aceitação: Lista de favoritos disponível.
 
+## Visão Funcional
+<img width="1011" height="521" alt="Visão Funcional IFConnect drawio (1)" src="https://github.com/user-attachments/assets/a53e8ba4-aa00-4a3c-9c9e-868d446487ab" />
+
+
 ## Requisitos Não Funcionais
 
 **RNF001**: Todas as ações do sistema devem ser registradas para auditoria.  
